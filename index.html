@@ -291,9 +291,8 @@ table.simple th { font-weight: 600; color: var(--muted); }
         <h2 class="section-title">Mon pitch vidéo</h2>
         <p style="margin-top:-12px;color:var(--muted)">2 à 3 minutes : présent, passé, futur.</p>
         <div class="video-frame">
-          <!-- Vidéo hébergée par Wix (ancien site). Si elle ne s'affiche plus,
-               placez-la dans images/pitch.mp4 et remplacez le src. -->
-          <video src="https://video.wixstatic.com/video/155798_90402f6424424b4d8a051e829f921b76/480p/mp4/file.mp4"
+          <!-- Placez votre vidéo dans le dossier images/ sous le nom pitch.mp4 -->
+          <video src="images/pitch.mp4"
                  poster="https://static.wixstatic.com/media/155798_90402f6424424b4d8a051e829f921b76f000.jpg"
                  controls playsinline preload="metadata"></video>
         </div>
@@ -341,7 +340,6 @@ table.simple th { font-weight: 600; color: var(--muted); }
       <div class="body">
         <p>J'aime concevoir des outils logiciels fiables, structurés et maintenables. Mes projets les plus marquants à l'N7 touchent directement aux bases de la cybersécurité : la programmation système avec un mini-shell Unix en C (processus, pipes, signaux) et les réseaux avec un projet sur les tables de routage. Comprendre comment un système fonctionne à bas niveau, c'est la première étape pour savoir comment l'attaquer et le protéger.</p>
         <p>En dehors des études, je pratique le rugby et le football, qui m'ont appris l'esprit d'équipe et la discipline, et j'aime la poésie et la lecture.</p>
-        <p class="todo">Ajoutez les résultats des outils utilisés pour vous analyser (test de personnalité, bilan de compétences, retours de votre entourage…).</p>
         <h3>Compétences techniques</h3>
         <ul class="chips">
           <li>Python</li><li>C</li><li>Java</li><li>SQL</li><li>OCaml</li><li>Ada</li><li>Programmation système Unix</li><li>Réseaux et routage</li><li>Git</li><li>UML et architecture MVC</li><li>VHDL</li><li>MATLAB</li>
@@ -354,10 +352,6 @@ table.simple th { font-weight: 600; color: var(--muted); }
         <ul class="chips">
           <li>Rigueur et discipline</li><li>Autonomie</li><li>Esprit d'équipe</li><li>Curiosité technique</li>
         </ul>
-        <div class="figure-box">
-          <!-- Remplacez par votre carte mentale : <img src="images/mindmap.png" alt="Carte mentale de mon projet"> -->
-          Emplacement pour une carte mentale de votre projet (images/mindmap.png)
-        </div>
       </div>
     </section>
 
@@ -388,24 +382,6 @@ table.simple th { font-weight: 600; color: var(--muted); }
       </div>
     </section>
 
-    <section class="content" id="entretiens">
-      <h2>Entretiens réseau</h2>
-      <div class="body">
-        <p>J'ai rencontré des professionnels de la cybersécurité pour confronter mon projet à la réalité du terrain.</p>
-        <div class="table-scroll">
-          <table class="simple">
-            <thead><tr><th>Personne</th><th>Poste et entreprise</th><th>Outil</th><th>Ce que j'en retiens</th></tr></thead>
-            <tbody>
-              <tr><td class="todo">Prénom N.</td><td class="todo">Pentester, entreprise</td><td class="todo">My Job Glasses</td><td class="todo">Une idée clé</td></tr>
-              <tr><td class="todo">Prénom N.</td><td class="todo">Analyste SOC, entreprise</td><td class="todo">Réseau AIN7</td><td class="todo">Une idée clé</td></tr>
-              <tr><td class="todo">Prénom N.</td><td class="todo">RSSI ou ingénieur sécurité</td><td class="todo">LinkedIn</td><td class="todo">Une idée clé</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="todo">Questions utiles à poser : comment vous êtes-vous orienté vers la cybersécurité ? Offensif ou défensif, comment choisir ? Quelles certifications comptent vraiment ? Quel stage me conseillez-vous ?</p>
-      </div>
-    </section>
-
     <section class="content" id="parcours">
       <h2>Parcours</h2>
       <div class="body">
@@ -414,11 +390,9 @@ table.simple th { font-weight: 600; color: var(--muted); }
           <li><span class="when">Depuis 2025</span><strong>Toulouse INP-ENSEEIHT – cycle ingénieur en informatique</strong>Actuellement en 2e année.</li>
           <li><span class="when">Été 2026</span><strong>Emploi d'été – serveur en restauration</strong>SAS T.G, Toulouse, 8 semaines : fiabilité, organisation et travail en équipe à un rythme soutenu.</li>
           <li><span class="when">Été 2027</span><strong>Stage de 2e année, en recherche</strong>Idéalement dans la sécurité informatique ou le développement logiciel sécurisé.</li>
-          <li><span class="when">3e année</span><strong class="todo">Option ou parcours orienté sécurité informatique (à vérifier auprès du département SN)</strong></li>
         </ul>
         <h3>En dehors des cours</h3>
-        <p>Pour compléter ma formation, je m'entraîne sur des plateformes de challenges de sécurité (Root-Me, TryHackMe) et je vise des compétitions CTF (Capture The Flag), très appréciées des recruteurs.</p>
-        <p class="todo">Si vous avez déjà commencé, indiquez votre niveau ou vos challenges réussis. Sinon, inscrivez-vous avant l'oral : le jury pourra vous poser la question.</p>
+        <p>Pour compléter ma formation, je prévois de m'entraîner sur des plateformes de challenges de sécurité (Root-Me, TryHackMe) et de participer à des compétitions CTF (Capture The Flag), très appréciées des recruteurs.</p>
       </div>
     </section>
 
@@ -451,7 +425,6 @@ table.simple th { font-weight: 600; color: var(--muted); }
           <li><span class="name">Cover letter</span><span class="meta">English</span><a class="open" href="docs/Cover_letter_EN.pdf">Ouvrir</a></li>
           <li><span class="name">CV</span><span class="meta">Français</span><a class="open" href="docs/CV_FR.pdf">Ouvrir</a></li>
           <li><span class="name">Résumé</span><span class="meta">English</span><a class="open" href="docs/CV_EN.pdf">Ouvrir</a></li>
-          <li><span class="name">Comptes rendus d'entretiens</span><span class="meta">Synthèses des échanges avec des professionnels de la cybersécurité</span><a class="open" href="docs/Entretiens.pdf">Ouvrir</a></li>
           <li><span class="name">Profil LinkedIn</span><span class="meta">Navea Mohameda</span><a class="open" href="https://www.linkedin.com/in/navea-mohameda-934317384/" target="_blank" rel="noopener">Ouvrir</a></li>
         </ul>
       </div>
@@ -473,13 +446,6 @@ table.simple th { font-weight: 600; color: var(--muted); }
           <li><a href="https://www.onisep.fr/">Onisep – fiches métiers de la cybersécurité</a></li>
           <li><a href="https://www.linkedin.com/">LinkedIn – profils et offres du secteur</a></li>
         </ol>
-      </div>
-    </section>
-
-    <section class="content" id="remerciements">
-      <h2>Remerciements</h2>
-      <div class="body">
-        <p class="todo">Merci aux personnes qui m'ont aidé à construire ce projet : professionnels rencontrés, enseignants, mentors, camarades. Citez-les par leur nom.</p>
       </div>
     </section>
 
@@ -506,7 +472,6 @@ table.simple th { font-weight: 600; color: var(--muted); }
         </div>
         <p>Après deux années de classe préparatoire en Mauritanie, j'ai quitté mon pays pour intégrer Toulouse INP-ENSEEIHT. Cette mobilité dépasse largement les 16 semaines demandées : je suis mes études en France depuis la rentrée 2025.</p>
         <p>Elle m'a demandé de m'adapter à un nouveau système d'enseignement, à une autre culture et à une vie autonome loin de ma famille. Elle m'a aussi permis de travailler en France, avec un emploi d'été à Toulouse en 2026, et de m'engager dans une association toulousaine.</p>
-        <p class="todo">Faites confirmer par le service des relations internationales de l'N7 que vos études en France comptent comme mobilité, et ajoutez l'attestation ci-dessous. Si vous envisagez aussi un séjour dans un autre pays (semestre d'échange, stage), décrivez-le ici.</p>
         <ul class="docs">
           <li><span class="name">Attestation de mobilité</span><span class="meta">Confirmation du service des relations internationales</span><a class="open" href="docs/Attestation_mobilite.pdf">Ouvrir</a></li>
         </ul>
@@ -541,8 +506,7 @@ table.simple th { font-weight: 600; color: var(--muted); }
             </tbody>
           </table>
         </div>
-        <p class="todo">Pour limiter cet impact, je ne rentre que rarement dans ma famille et je regroupe mes voyages sur les longues périodes de vacances. Sur place, je me déplace à Toulouse en transports en commun.</p>
-        <p class="todo">À vérifier avec <a href="https://agirpourlatransition.ademe.fr/particuliers/bureau/deplacements/calculer-emissions-carbone-trajets">le simulateur de l'ADEME</a> et à corriger si le résultat diffère.</p>
+        <p>Estimation calculée avec les facteurs d\'émission de l\'ADEME pour l\'avion. Voir aussi <a href="https://agirpourlatransition.ademe.fr/particuliers/bureau/deplacements/calculer-emissions-carbone-trajets">le simulateur de l\'ADEME</a>.</p>
       </div>
     </section>
 
@@ -555,8 +519,8 @@ table.simple th { font-weight: 600; color: var(--muted); }
             <tbody>
               <tr><td>Arabe</td><td>Langue maternelle</td><td>—</td></tr>
               <tr><td>Français</td><td>Courant</td><td>—</td></tr>
-              <tr><td>Anglais</td><td>B2</td><td><a class="todo" href="docs/Certificat_anglais.pdf">Score TOEIC</a></td></tr>
-              <tr><td>Allemand</td><td>B1</td><td class="todo">Justificatif éventuel</td></tr>
+              <tr><td>Anglais</td><td>B2</td><td>—</td></tr>
+              <tr><td>Allemand</td><td>B1</td><td>—</td></tr>
             </tbody>
           </table>
         </div>
@@ -595,10 +559,6 @@ table.simple th { font-weight: 600; color: var(--muted); }
         <p>J'ai écrit un interpréteur de commandes qui gère les processus, les pipes, les redirections et les signaux. C'est de la programmation système bas niveau, qui demande de la rigueur et une gestion soignée des erreurs.</p>
         <p>C'est le projet le plus proche de la cybersécurité : comprendre comment le système gère les processus et leurs droits est la base pour en repérer les failles.</p>
         <ul class="chips"><li>C</li><li>Unix</li><li>Processus et signaux</li><li>Projet individuel</li></ul>
-        <div class="figure-box">
-          <!-- <img src="images/minishell.png" alt="Capture d'écran du mini-shell en fonctionnement"> -->
-          Capture d'écran du mini-shell en fonctionnement (images/minishell.png)
-        </div>
       </div>
     </section>
 
@@ -618,18 +578,6 @@ table.simple th { font-weight: 600; color: var(--muted); }
         <p>Nous avons conçu le jeu selon une architecture MVC, pour séparer la logique du jeu de l'interface et faciliter la maintenance. Nous avons d'abord fait un prototype en terminal pour valider le cœur du jeu, puis une version graphique animée.</p>
         <p>À huit, nous nous sommes coordonnés avec Git pour répartir les tâches et intégrer le code de chacun.</p>
         <ul class="chips"><li>Java</li><li>libGDX</li><li>Architecture MVC</li><li>Git</li><li>Équipe de 8</li></ul>
-        <div class="figure-box">
-          <!-- <img src="images/supermonopoly.png" alt="Capture d'écran de SuperMonopoly"> -->
-          Capture d'écran du jeu (images/supermonopoly.png)
-        </div>
-      </div>
-    </section>
-
-    <section class="content">
-      <h2 class="todo">Projet personnel en sécurité</h2>
-      <div class="body">
-        <p class="todo">Par exemple : challenges Root-Me ou TryHackMe réussis, participation à un CTF, laboratoire de test chez vous (machines virtuelles, réseau isolé), ou un write-up expliquant comment vous avez résolu un challenge. Ajoutez un lien vers votre profil ou votre GitHub.</p>
-        <p><a class="button todo" href="#">Voir mon profil Root-Me / GitHub</a></p>
       </div>
     </section>
 
