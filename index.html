@@ -94,7 +94,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
   aspect-ratio: 4 / 5; border-radius: var(--radius-lg); overflow: hidden;
   background: var(--brick); position: relative;
 }
-.portrait img { width: 100%; height: 100%; object-fit: cover; }
+.portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
 .portrait .initials {
   position: absolute; inset: 0; display: grid; place-items: center;
   font-family: var(--display); font-weight: 800; font-size: 5rem; color: var(--brick-ink);
@@ -157,6 +157,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .chips li { background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: .95rem; }
 
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 24px 28px; margin: 0 0 16px; }
+.panel p + p { margin-top: 10px; }
 .panel h3 { margin-top: 0; }
 .panel p:last-child { margin-bottom: 0; }
 
@@ -330,7 +331,7 @@ table.simple th { font-weight: 600; color: var(--muted); }
         </div>
         <p>L'ingénieur en cybersécurité protège les systèmes d'information d'une organisation : il identifie les failles, conçoit des architectures sécurisées, surveille les attaques et réagit aux incidents. Selon le poste, il est plutôt du côté offensif (tests d'intrusion, audit) ou défensif (centre opérationnel de sécurité, réponse à incident).</p>
         <p>Ce métier réunit ce qui me plaît dans ma formation en Sciences du Numérique : la programmation, les réseaux et les systèmes, avec une dimension concrète et utile, puisqu'il s'agit de protéger des entreprises, des services publics et des personnes.</p>
-        <p>Ce qui m'attire le plus dans ma formation, ce sont les langages bas niveau et les réseaux : comprendre ce qui se passe vraiment dans la machine et entre les machines. En approfondissant ces sujets, je me suis intéressé aux attaques qui exploitent leurs failles et aux moyens de s'en protéger. La cybersécurité est le métier qui réunit ces deux centres d'intérêt.</p>
+        <p>Ce qui m'attire le plus dans ma formation, c'est le bas niveau (Linux, noyau) et les réseaux : comprendre ce qui se passe vraiment dans la machine et entre les machines. En approfondissant ces sujets, je me suis intéressé aux attaques qui exploitent leurs failles et aux moyens de s'en protéger. La cybersécurité est le métier qui réunit ces deux centres d'intérêt.</p>
       </div>
     </section>
 
@@ -384,20 +385,24 @@ table.simple th { font-weight: 600; color: var(--muted); }
     <section class="content" id="entretiens">
       <h2>Entretiens réseau</h2>
       <div class="body">
-        <p>Pour confronter mon projet à la réalité du terrain, j'ai échangé avec un professionnel de la cybersécurité.</p>
+        <p>Pour confronter mon projet à la réalité du terrain, j'ai échangé avec deux professionnels de la cybersécurité.</p>
+
+        <div class="panel">
+          <h3>Yassair Abdel Talla Fopa</h3>
+          <p>Ingénieur réseau et cybersécurité chez Davidson, à Toulouse. Formé au Cameroun puis à l'INP Toulouse, plus de vingt certifications (Cisco CCNP, Fortinet NSE7, CISSP). Entretien via My Job Glasses le 27 novembre 2026.</p>
+          <p><strong>Son conseil :</strong> maîtriser les réseaux d'abord. Pour lui, on sécurise mieux une infrastructure que l'on sait soi-même concevoir.</p>
+        </div>
+
         <div class="panel">
           <h3>Youssef Khlil, Ph.D</h3>
-          <p>Formateur certifié PECB et Cisco, spécialiste de l'audit des systèmes d'information, de la sécurité réseau et du hacking éthique (Sénégal). Contacté sur LinkedIn, entretien téléphonique d'environ 2 heures en décembre 2026.</p>
+          <p>Formateur certifié PECB et Cisco, spécialiste de l'audit des systèmes d'information, de la sécurité réseau et du hacking éthique (Sénégal). Après une première discussion sur LinkedIn, nous avons eu un appel d'une à deux heures environ, en décembre 2026.</p>
+          <p><strong>Ses conseils :</strong> faire des stages en cybersécurité, se former et passer des certifications (par exemple celles d'AWS sur le cloud), et construire un réseau professionnel, ce qu'il juge obligatoire dans ce secteur.</p>
         </div>
-        <h3>Ses conseils</h3>
-        <ul>
-          <li><strong>Faire des stages en cybersécurité</strong> : l'expérience pratique est indispensable.</li>
-          <li><strong>Se former et passer des certifications</strong>, par exemple celles d'AWS sur le cloud.</li>
-          <li><strong>Construire un réseau professionnel</strong> : selon lui, c'est obligatoire dans ce secteur.</li>
-        </ul>
+
         <h3>Ce que je retiens</h3>
-        <p>Cet échange confirme mon choix de la cybersécurité. Mon stage de 2e année sera orienté sécurité, je vais commencer une première certification, en intégrant le cloud à mon projet, et développer mon réseau sur LinkedIn et auprès des anciens de l'N7.</p>
+        <p>Ces deux échanges confirment mon choix de la cybersécurité et me donnent un ordre de marche : consolider d'abord mes bases en réseaux, viser un stage de 2e année qui touche aux réseaux et à la sécurité, me renseigner sur les certifications en intégrant le cloud à mon projet, et développer mon réseau sur LinkedIn et auprès des anciens de l'N7.</p>
         <ul class="docs">
+          <li><span class="name">Compte rendu d'entretien</span><span class="meta">Yassair Abdel Talla Fopa · novembre 2026</span><a class="open" href="Entretien_Yassair_Fopa.pdf">Ouvrir</a></li>
           <li><span class="name">Compte rendu d'entretien</span><span class="meta">Youssef Khlil · décembre 2026</span><a class="open" href="Entretien_Youssef_Khlil.pdf">Ouvrir</a></li>
         </ul>
       </div>
@@ -422,16 +427,16 @@ table.simple th { font-weight: 600; color: var(--muted); }
       <div class="body">
         <ol class="roadmap">
           <li><span class="when">2027</span><span>Stage de 2e année en sécurité : audit, SOC ou développement sécurisé. Premiers CTF en équipe.</span></li>
-          <li><span class="when">2027–28</span><span>3e année à l'ENSEEIHT, avec une option orientée sécurité informatique.</span></li>
+          <li><span class="when">2027–28</span><span>3e année à l'ENSEEIHT, parcours TLS-SEC (Toulouse Sécurité) ou IBDIOT.</span></li>
           <li><span class="when">2028</span><span>Stage de fin d'études en cybersécurité, si possible chez un industriel ou un cabinet d'audit.</span></li>
-          <li><span class="when">2029–31</span><span>Premier poste d'ingénieur cybersécurité ou de pentester junior. Certification reconnue (par exemple OSCP).</span></li>
+          <li><span class="when">2029–31</span><span>Premier poste d'ingénieur cybersécurité ou de pentester junior.</span></li>
           <li><span class="when">2032–36</span><span>Ingénieur sécurité confirmé, puis architecte sécurité ou responsable d'équipe. À plus long terme, RSSI.</span></li>
         </ol>
         <h3>Si mon plan doit changer</h3>
         <div class="plans">
           <div class="panel"><small>Plan A</small><h3>Ingénieur cybersécurité offensive</h3><p>Pentest et audit de sécurité.</p></div>
-          <div class="panel"><small>Plan B</small><h3>Cybersécurité défensive</h3><p>Analyste SOC, réponse à incident ou DevSecOps : mêmes compétences, autre angle.</p></div>
-          <div class="panel"><small>Plan C</small><h3>Recherche ou conseil</h3><p>Doctorat en sécurité informatique dans un laboratoire toulousain, ou consultant en gouvernance de la sécurité.</p></div>
+          <div class="panel"><small>Plan B</small><h3>Cybersécurité défensive</h3><p>Analyste SOC ou réponse à incident : mêmes compétences, autre angle.</p></div>
+          <div class="panel"><small>Plan C</small><h3>Ingénieur DevOps</h3><p>Automatiser le déploiement et fiabiliser les infrastructures, avec la sécurité intégrée dès la conception.</p></div>
         </div>
       </div>
     </section>
@@ -439,7 +444,7 @@ table.simple th { font-weight: 600; color: var(--muted); }
     <section class="content" id="remerciements">
       <h2>Remerciements</h2>
       <div class="body">
-        <p>Je remercie Youssef Khlil pour le temps qu'il m'a consacré et pour ses conseils, qui ont rendu mon projet plus concret.</p>
+        <p>Je remercie Yassair Abdel Talla Fopa et Youssef Khlil pour le temps qu'ils m'ont consacré et pour leurs conseils, qui ont rendu mon projet plus concret.</p>
       </div>
     </section>
 
@@ -447,10 +452,7 @@ table.simple th { font-weight: 600; color: var(--muted); }
       <h2>Documents du PPP</h2>
       <div class="body">
         <ul class="docs">
-          <li><span class="name">Présentation PPP de janvier</span><span class="meta">6 à 8 diapositives présentées au jury</span><a class="open" href="docs/Presentation_PPP.pdf">Ouvrir</a></li>
-          <li><span class="name">Offre d'emploi choisie</span><span class="meta">Offre de stage ou d'emploi d'ingénieur cybersécurité</span><a class="open" href="docs/Offre_emploi.pdf">Ouvrir</a></li>
-          <li><span class="name">Lettre de motivation</span><span class="meta">Français</span><a class="open" href="docs/Lettre_FR.pdf">Ouvrir</a></li>
-          <li><span class="name">Cover letter</span><span class="meta">English</span><a class="open" href="docs/Cover_letter_EN.pdf">Ouvrir</a></li>
+          <li><span class="name">Présentation PPP de janvier</span><span class="meta">6 à 8 diapositives présentées au jury</span><a class="open" href="Presentation_PPP.pdf">Ouvrir</a></li>
           <li><span class="name">CV</span><span class="meta">Français</span><a class="open" href="CV.pdf">Ouvrir</a></li>
           <li><span class="name">Résumé</span><span class="meta">English</span><a class="open" href="CV_EN.pdf">Ouvrir</a></li>
           <li><span class="name">Profil LinkedIn</span><span class="meta">Navea Mohameda</span><a class="open" href="https://www.linkedin.com/in/navea-mohameda-934317384/" target="_blank" rel="noopener">Ouvrir</a></li>
@@ -593,11 +595,12 @@ table.simple th { font-weight: 600; color: var(--muted); }
     <section class="content">
       <h2>Soutien scolaire bénévole avec Saisissez Votre Chance</h2>
       <div class="body">
-        <p><strong>Association Saisissez Votre Chance (SVC) · Toulouse · depuis septembre 2026</strong></p>
+        <p><strong>Association <a href="https://www.linkedin.com/company/saisissez-votre-chance/" target="_blank" rel="noopener">Saisissez Votre Chance</a> (SVC) · Toulouse · depuis septembre 2026</strong></p>
         <p>Chaque dimanche, je donne deux heures de cours de mathématiques et de physique à des collégiens et des lycéens accompagnés par l'association. J'explique les notions qui leur posent problème, je les aide à faire leurs exercices et à préparer leurs contrôles.</p>
         <p>Ces matières, je les ai beaucoup travaillées pendant mes deux années de classe préparatoire MPSI/MP. Les transmettre est une façon de rendre ce que j'ai reçu et d'aider des élèves à prendre confiance en eux.</p>
         <div class="stat"><strong>2 h</strong><span>chaque dimanche, depuis septembre 2026</span></div>
         <div class="stat"><strong>Collège et lycée</strong><span>en mathématiques et en physique</span></div>
+        <p><a class="button" href="https://www.linkedin.com/company/saisissez-votre-chance/" target="_blank" rel="noopener">Voir l'association sur LinkedIn</a></p>
       </div>
     </section>
 
